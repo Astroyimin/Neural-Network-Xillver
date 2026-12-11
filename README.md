@@ -53,7 +53,15 @@ spec = (spec -spec.min())/(spec.max()-spec.min())-1
 
 As same with *xillver* [see [Garcia 2013](https://arxiv.org/abs/1303.2112)], the spectrum has 3000 energy grids, the fits file is available on [relxill](https://www.sternwarte.uni-erlangen.de/~dauser/research/relxill/). 
 
-Our neural network model shows good ability to map the input parameters to the spectrum. The result is show in `result`. 
+## Results
+
+Each figure compares the network output with the xillver spectrum computed in XSPEC (left) and shows their ratio (right), for random parameter sets drawn from the training dataset. Both spectra are plotted in the normalised log-flux representation used for training (the exponential of the min-max-scaled log flux), so the ratio measures agreement in that representation rather than in physical flux units.
+
+<img src="result/0.png" width="100%" />
+<img src="result/7.png" width="100%" />
+
+More examples are in `result/`. A held-out evaluation in physical flux units will be added.
+
 
 Trained model store in `model`
 
