@@ -24,7 +24,7 @@ def transform_to_torch(X,Y,device,batchsize = 32,shuffle=True,test_split=0.01):
     test_size = int(test_split * dataset_size)
     train_size = dataset_size - test_size
     train_dataset, test_dataset = torch.utils.data.random_split(dataset, [train_size, test_size])
-    train_loader = torch.utils.data.DataLoader(dataset, batch_size=batchsize, shuffle=shuffle)
+    train_loader = torch.utils.data.DataLoader(train_dataset, batch_size=batchsize, shuffle=shuffle)
     test_loader = torch.utils.data.DataLoader(test_dataset, batch_size=batchsize, shuffle=False) 
     return train_loader,test_loader
 

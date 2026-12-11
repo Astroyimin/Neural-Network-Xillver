@@ -1,5 +1,5 @@
 # Neural Network Xillver
- This repository is to convert xillver table model to neural netwok. The goal is to accelerate the reading table process in relxill 
+ This repository is to convert the xillver table model to a neural network. The goal is to accelerate the reading table process in relxill 
 
 
 ## Model Structure
@@ -8,7 +8,7 @@ The model has 6 linear layers, after that a `tanh` activation is applied.
 
 **Physical loss function**
 
-Due to many line emission features at 0.1-1keV, we introduce a physical reasonable loss function, making the training pay more attention on this part.
+Due to many line emission features at 0.2-1 keV, we introduce a physical reasonable loss function, making the training pay more attention on this part.
 
 ```
  linerang_real = real_spectrum[:, up_boundary:bo_boundary]
